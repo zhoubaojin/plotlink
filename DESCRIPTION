@@ -1,0 +1,25 @@
+Package: plotlink
+Type: Package
+Title: Link the Y-Axes of Two Arbitrary Plots with Connectors
+Version: 0.3.0
+Authors@R: person("Baojin", "Zhou", email = "zhoubaojin1987@qq.com", role = c("aut", "cre"))
+Description: Link the y-axis categories of two arbitrary ggplot2 plots side by
+    side with connecting lines or curves via patchwork. The two plots' y-axis
+    labels face each other, and the links are defined externally by the user as
+    a two-column data frame (source and target). Connectors support colour,
+    width, transparency, line type, curvature and an optional arrow head at the
+    target end.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.6.0)
+Imports:
+    ggplot2,
+    dplyr,
+    tidyr,
+    rlang,
+    grid,
+    patchwork
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
