@@ -1,0 +1,34 @@
+Package: plotlink
+Type: Package
+Title: Connect Categorical Axes of Two 'ggplot2' Plots
+Version: 0.3.1
+Authors@R: c(
+    person("Baojin", "Zhou", email = "zhoubaojin1987@qq.com",
+           role = c("aut", "cre"))
+  )
+Author: Baojin Zhou [aut, cre]
+Maintainer: Baojin Zhou <zhoubaojin1987@qq.com>
+Description: Draws link lines, optionally with arrow heads, between the
+    categorical labels of an axis shared by two 'ggplot2' plots. Plots are
+    composed with 'patchwork': `p1 + p2` links the y axis (the two plots are
+    placed side by side and their y labels face each other in the central
+    corridor), while `p1 / p2` links the x axis (the plots are stacked and the
+    x labels of the second plot are moved to the top). The links are described
+    by a two-column table of `from` and `to` nodes, and every graphical
+    property of a link (colour, line width, line type, transparency, arrow head
+    size and curvature) can either be a constant or be mapped to a column of
+    that table, mirroring the behaviour of `geom_line()` aesthetics. Nodes that
+    are unique to one of the plots can be linked in either direction, and a
+    node can be linked to itself. Faceted plots are linked facet by facet.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: ggplot2 (>= 3.5.0), gtable (>= 0.3.0), grDevices, grid,
+    patchwork (>= 1.2.0), rlang
+Suggests: testthat (>= 3.0.0), knitr, rmarkdown
+Config/testthat/edition: 3
+Config/Needs/website: rmarkdown
+URL: https://github.com/zhoubaojin/plotlink
+BugReports: https://github.com/zhoubaojin/plotlink/issues
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1
